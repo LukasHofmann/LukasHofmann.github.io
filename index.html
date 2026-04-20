@@ -1,23 +1,123 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meine erste GitHub Page</title>
+    <title>Lukas Moritz Hofmann</title>
     <style>
+        /* Schlichtes, akademisches Design */
         body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin-top: 50px;
-            background-color: #f4f4f9;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px; /* Begrenzt die Breite für bessere Lesbarkeit */
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: #fdfdfd;
+        }
+        header {
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
         }
         h1 {
-            color: #333;
+            margin-bottom: 0.2rem;
+            color: #111;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-top: 0;
+        }
+        a {
+            color: #0366d6;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        h2 {
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 0.5rem;
+            color: #222;
+            margin-top: 2.5rem;
+        }
+        .entry {
+            margin-bottom: 1.5rem;
+        }
+        .entry-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .entry-meta {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        .entry-desc {
+            margin-top: 0.3rem;
         }
     </style>
 </head>
 <body>
-    <h1>Hallo Welt! 👋</h1>
-    <p>Das ist meine brandneue GitHub.io Webseite.</p>
+
+    <header>
+        <h1>Lukas Moritz Hofmann</h1>
+        <p class="subtitle">MA Student in Sociology | Quantitative Inequality Research</p>
+        <p>
+            <a href="mailto:lukas.m.hofmann@gmail.com">lukas.m.hofmann@gmail.com</a> | 
+            <a href="https://github.com/lukas-m-hofmann" target="_blank">GitHub</a>
+        </p>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Master's student in Sociology at the <strong>Ludwig-Maximilians-Universität München</strong>, specializing in the quantitative inequality research track. Currently, I am working as a Research Assistant in the Emmy Noether Group "Varieties of Egalitarianism" at the <strong>Universität Konstanz</strong>.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        
+        <div class="entry">
+            <div class="entry-title">MA in Sociology</div>
+            <div class="entry-meta">Ludwig-Maximilians-Universität München | 10/2025 – 09/2027</div>
+        </div>
+
+        <div class="entry">
+            <div class="entry-title">BA in Political Science</div>
+            <div class="entry-meta">Freie Universität Berlin | 10/2020 – 09/2025</div>
+            <div class="entry-desc">
+                Minors in Computer Science and Teaching. Graduated with distinction (1.5). Includes an exchange year at Sciences Po Paris (Certificate in Social Sciences and Humanities, cum laude).
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Research Experience</h2>
+        
+        <div class="entry">
+            <div class="entry-title">Research Assistant to Alexander Horn</div>
+            <div class="entry-meta">Universität Konstanz | 02/2026 – 04/2026</div>
+            <div class="entry-desc">
+                Cluster of Excellence "The Politics of Inequality". Assisting with code writing, literature reviews, and classifying party manifestos.
+            </div>
+        </div>
+
+        <div class="entry">
+            <div class="entry-title">Intern to Bastian Betthäuser</div>
+            <div class="entry-meta">Sciences Po Paris (CRIS)</div>
+            <div class="entry-desc">
+                Worked on producing a draft paper based on the findings of my Bachelor's thesis regarding educational inequality.
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <p><strong>Programming:</strong> Python, Java, R</p>
+        <p><strong>Software:</strong> Office, LaTeX, Stata</p>
+    </section>
+
 </body>
 </html>
